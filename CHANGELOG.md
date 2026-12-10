@@ -8,6 +8,9 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
+### 🐞 Bug fixes
+- Bump the Rust toolchain used by the action to 1.95.0, since the latest `cargo-deny` no longer installs with 1.94.1.
+
 ## v1.0.4 - 2026-06-29
 
 ### 🐞 Bug fixes
