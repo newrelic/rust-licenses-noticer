@@ -8,6 +8,18 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
+## v1.0.5 - 2026-12-10
+
+### 🐞 Bug fixes
+- Bump the Rust toolchain used by the action to 1.95.0, since the latest `cargo-deny` no longer installs with 1.94.1.
+
+### ⛓️ Dependencies
+- Updated rust crate clap to 4.6.10
+- Updated rust crate thiserror to 2.0.21
+- Updated rust crate serde to 1.0.229
+- Updated rust crate serde_json to 1.0.157
+- Updated rust crate tera to 2.4.0
+
 ## v1.0.4 - 2026-06-29
 
 ### 🐞 Bug fixes
