@@ -1,6 +1,6 @@
 [package]
 name = "rust-licenses-noticer"
-version = "1.0.4"
+version = "1.0.5"
 authors = ["The New Relic Agent Control Team"]
 edition = "2024"
 publish = false
