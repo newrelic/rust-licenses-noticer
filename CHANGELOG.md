@@ -8,6 +8,11 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
+## v1.1.0 - 2026-12-11
+
+### 🚀 Enhancements
+- Install a pinned, prebuilt `cargo-deny` 0.22.3 in the action instead of compiling the latest release, so new `cargo-deny` releases no longer break it.
+
 ## v1.0.5 - 2026-12-10
 
 ### 🐞 Bug fixes
