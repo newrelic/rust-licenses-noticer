@@ -1,2 +1,0 @@
-type: enhancement
-message: Install a pinned, prebuilt `cargo-deny` 0.22.3 in the action instead of compiling the latest release, so new `cargo-deny` releases no longer break it.
