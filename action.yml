@@ -23,14 +23,15 @@ inputs:
 runs:
   using: "composite"
   steps:
-    - name: Install Rust stable
-      uses: dtolnay/rust-toolchain@79536f047a033aa558f358128a1e991ee36b3583 # 1.95.0
+    - name: Install Rust
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
+      with:
+        toolchain: 1.95.0
 
     - name: Install cargo-deny
-      run: >
-        cargo install cargo-deny
-        --quiet --locked
-      shell: bash
+      uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+      with:
+        tool: cargo-deny@0.22.3
 
     - name: Retrieve dependencies with cargo deny
       run: >

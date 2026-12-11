@@ -6,6 +6,10 @@ on:
     # ref via `cargo install --branch ${{ github.ref_name }}`. On a tag push
     # (e.g. the moving `v1` tag updated during a release) that ref is a tag, not
     # a branch, so the install fails with "failed to find branch". Skip tags.
+    # `branches` must be set explicitly: with only `tags-ignore`, GitHub does
+    # not run the workflow for branch pushes at all.
+    branches:
+      - "**"
     tags-ignore:
       - "**"
 # See https://docs.github.com/en/actions/using-jobs/using-concurrency

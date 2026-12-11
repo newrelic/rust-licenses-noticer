@@ -2,5 +2,15 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>newrelic/newrelic-agent-control//.github/renovate-shared-base.json"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Update the cargo-deny version installed through taiki-e/install-action",
+      "managerFilePatterns": ["/^action\\.yml$/"],
+      "matchStrings": ["tool:\\s*cargo-deny@(?<currentValue>\\S+)"],
+      "datasourceTemplate": "crate",
+      "depNameTemplate": "cargo-deny"
+    }
   ]
 }
