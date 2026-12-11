@@ -11,14 +11,6 @@
       "matchStrings": ["tool:\\s*cargo-deny@(?<currentValue>\\S+)"],
       "datasourceTemplate": "crate",
       "depNameTemplate": "cargo-deny"
-    },
-    {
-      "customType": "regex",
-      "description": "Update the Rust toolchain version installed through dtolnay/rust-toolchain",
-      "managerFilePatterns": ["/^action\\.yml$/"],
-      "matchStrings": ["toolchain:\\s*(?<currentValue>\\d+\\.\\d+\\.\\d+)"],
-      "datasourceTemplate": "github-releases",
-      "depNameTemplate": "rust-lang/rust"
     }
   ]
 }
